@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">RiskSense technical architecture</title>
+  <desc id="desc">Endpoint and infrastructure signals flow into a RiskSense Agent. Vulnerability intelligence, AI risk analysis, and SOC feedback enrich the agent. It produces a score from 1 to 100 with a drill-down by risk factor.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#4f7890"/></marker>
+    <style>
+      .title{font:700 29px Arial,sans-serif;fill:#102f48}.subtitle{font:400 16px Arial,sans-serif;fill:#587087}.group{font:700 17px Arial,sans-serif;fill:#fff;letter-spacing:.4px}.box{font:600 19px Arial,sans-serif;fill:#fff}.small{font:400 15px Arial,sans-serif;fill:#dcebf3}.agent{font:700 25px Arial,sans-serif;fill:#fff}.label{font:600 15px Arial,sans-serif;fill:#21465d}.score{font:700 23px Arial,sans-serif;fill:#fff}.detail{font:400 18px Arial,sans-serif;fill:#fff}.number{font:700 16px Arial,sans-serif;fill:#e6bd4d}
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="#f5f8fb"/>
+  <text x="60" y="60" class="title">RiskSense — Technical Architecture</text>
+  <text x="60" y="88" class="subtitle">Centralized risk scoring from endpoint, application, software, and network telemetry</text>
+
+  <rect x="50" y="125" width="335" height="705" rx="18" fill="#ed7530"/>
+  <text x="76" y="163" class="group">SIGNAL SOURCES</text>
+  <text x="76" y="187" class="small">Endpoint &amp; infrastructure telemetry</text>
+  <g fill="#165f7c" stroke="#093c52" stroke-width="2">
+    <rect x="78" y="216" width="265" height="82" rx="9"/><rect x="78" y="321" width="265" height="82" rx="9"/>
+    <rect x="78" y="426" width="265" height="82" rx="9"/><rect x="78" y="531" width="265" height="82" rx="9"/><rect x="78" y="636" width="265" height="82" rx="9"/>
+  </g>
+  <g class="box" text-anchor="middle"><text x="210" y="265">VM Tool</text><text x="210" y="370">Antivirus</text><text x="210" y="475">Application</text><text x="210" y="580">Software</text><text x="210" y="685">Network</text></g>
+
+  <g stroke="#4f7890" stroke-width="2.4" fill="none" marker-end="url(#arrow)">
+    <path d="M343 257 L602 363"/><path d="M343 362 L602 393"/><path d="M343 467 L602 423"/><path d="M343 572 L602 454"/><path d="M343 677 L602 484"/>
+    <path d="M800 205 L731 320"/><path d="M1020 273 L770 364"/><path d="M684 628 L672 523"/>
+    <path d="M786 424 L1080 424"/><path d="M1218 471 L1218 553"/>
+  </g>
+  <g class="label"><text x="412" y="275">Vulnerability information / CVE ID</text><text x="430" y="352">Malware alert</text><text x="422" y="442">Vulnerability · code change · developer activity</text><text x="420" y="568">Bug / vulnerability</text><text x="420" y="681">Network vulnerability</text></g>
+
+  <g fill="#165f7c" stroke="#093c52" stroke-width="2">
+    <rect x="610" y="145" width="250" height="95" rx="16"/><rect x="1020" y="220" width="220" height="95" rx="16"/><rect x="575" y="630" width="185" height="115" rx="9"/>
+  </g>
+  <g class="box" text-anchor="middle"><text x="735" y="181">Vulnerability DB</text><text x="735" y="207" class="small">Repository / Gartner reports</text><text x="1130" y="276">AI risk analysis</text><text x="668" y="698">SOC</text><text x="668" y="722" class="small">Analyst feedback</text></g>
+
+  <circle cx="690" cy="424" r="98" fill="#0d6684" stroke="#093c52" stroke-width="3"/>
+  <text x="690" y="418" class="agent" text-anchor="middle">RiskSense</text><text x="690" y="449" class="agent" text-anchor="middle">Agent</text>
+
+  <rect x="1080" y="375" width="275" height="98" rx="12" fill="#0d6684" stroke="#093c52" stroke-width="2"/>
+  <text x="1218" y="415" class="score" text-anchor="middle">RISK SCORE</text><text x="1218" y="445" class="score" text-anchor="middle">1–100</text>
+  <text x="1242" y="525" class="label">Double-click to drill down</text>
+
+  <rect x="1020" y="553" width="395" height="220" rx="12" fill="#165f7c" stroke="#093c52" stroke-width="2"/>
+  <text x="1050" y="595" class="box">Risk-factor breakdown</text>
+  <g class="detail"><text x="1055" y="637"><tspan class="number">01</tspan><tspan dx="14">Malware</tspan><tspan x="1345" text-anchor="end">20</tspan></text><text x="1055" y="674"><tspan class="number">02</tspan><tspan dx="14">Vulnerability</tspan><tspan x="1345" text-anchor="end">40</tspan></text><text x="1055" y="711"><tspan class="number">03</tspan><tspan dx="14">Bug</tspan><tspan x="1345" text-anchor="end">10</tspan></text><text x="1055" y="748"><tspan class="number">04</tspan><tspan dx="14">Network</tspan><tspan x="1345" text-anchor="end">40</tspan></text></g>
+</svg>

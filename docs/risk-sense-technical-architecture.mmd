@@ -1,0 +1,31 @@
+flowchart LR
+  subgraph Signal_Sources[Endpoint and infrastructure signals]
+    direction TB
+    VM[VM Tool]
+    AV[Antivirus]
+    APP[Application]
+    SW[Software]
+    NET[Network]
+  end
+
+  VM -->|Vulnerability information / CVE ID| AGENT((RiskSense Agent))
+  AV -->|Malware alert| AGENT
+  APP -->|Vulnerability, code change, developer activity| AGENT
+  SW -->|Bug / vulnerability| AGENT
+  NET -->|Network vulnerability| AGENT
+
+  VDB[Vulnerability DB<br/>Repository / Gartner reports] -->|Vulnerability context| AGENT
+  AI[AI risk analysis] -->|Risk enrichment| AGENT
+  SOC[SOC] -->|Analyst feedback| AGENT
+
+  AGENT -->|Risk score: 1–100| SCORE[Risk score]
+  SCORE -->|Double-click / drill down| BREAKDOWN["Risk-factor breakdown<br/>1. Malware — 20<br/>2. Vulnerability — 40<br/>3. Bug — 10<br/>4. Network — 40"]
+
+  classDef source fill:#0f5f78,stroke:#073447,color:#fff,stroke-width:2px;
+  classDef service fill:#165d78,stroke:#073447,color:#fff,stroke-width:2px;
+  classDef agent fill:#0e6685,stroke:#073447,color:#fff,stroke-width:3px;
+  classDef output fill:#1b637c,stroke:#073447,color:#fff,stroke-width:2px;
+  class VM,AV,APP,SW,NET source;
+  class VDB,AI,SOC service;
+  class AGENT agent;
+  class SCORE,BREAKDOWN output;
