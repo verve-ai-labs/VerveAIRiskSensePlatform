@@ -1,0 +1,8 @@
+{
+  "name": "RiskSense Platform",
+  "description": "Centralized cybersecurity risk scoring, evidence-grounded findings triage, threat intelligence health, technical architecture, and MVP sprint backlog for VerveAI RiskSense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
